@@ -1,0 +1,10 @@
+interface escrow_applet {
+    mutate create_escrow(params: bytes) -> bytes;
+    mutate lock_funds(params: bytes) -> bytes;
+    mutate confirm_shipment(params: bytes) -> bytes;
+    mutate confirm_delivery(params: bytes) -> bytes;
+    mutate release_funds(params: bytes) -> bytes;
+    mutate refund_buyer(params: bytes) -> bytes;
+    mutate freeze_escrow(params: bytes) -> bytes;
+    mutate resolve_dispute(params: bytes) -> bytes;
+}

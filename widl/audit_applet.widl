@@ -1,0 +1,4 @@
+interface audit_applet {
+    mutate record_step(params: bytes) -> bytes;
+    query  get_log_entry(params: bytes) -> bytes;
+}

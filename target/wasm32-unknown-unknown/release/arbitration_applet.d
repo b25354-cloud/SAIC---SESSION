@@ -1,0 +1,1 @@
+/mnt/c/Users/JENISH/acp_protocol/target/wasm32-unknown-unknown/release/arbitration_applet.wasm: /mnt/c/Users/JENISH/acp_protocol/acp_shared/src/lib.rs /mnt/c/Users/JENISH/acp_protocol/arbitration_applet/src/lib.rs

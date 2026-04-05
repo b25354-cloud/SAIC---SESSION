@@ -1,0 +1,4 @@
+interface transaction_nft_applet {
+    mutate mint_transaction_nft(params: bytes) -> bytes;
+    query  get_nft(params: bytes) -> bytes;
+}

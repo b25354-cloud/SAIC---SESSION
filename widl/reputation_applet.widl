@@ -1,0 +1,4 @@
+interface reputation_applet {
+    mutate update_reputation(params: bytes) -> bytes;
+    query  get_reputation(params: bytes) -> bytes;
+}

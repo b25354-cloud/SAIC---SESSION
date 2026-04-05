@@ -1,0 +1,12 @@
+[package]
+name = "commerce_applet"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+acp_shared = { path = "../acp_shared" }
+borsh = { version = "1.5", features = ["derive"] }
+sha2 = { version = "0.10", default-features = false }

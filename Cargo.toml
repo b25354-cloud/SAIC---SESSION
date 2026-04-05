@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "acp_shared",
+    "commerce_applet",
+    "escrow_applet",
+    "arbitration_applet",
+    "reputation_applet",
+    "transaction_nft_applet",
+    "audit_applet",
+]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

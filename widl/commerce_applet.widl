@@ -1,0 +1,10 @@
+interface commerce_applet {
+    mutate func create_listing(params: list<u8>) -> list<u8>;
+    mutate func update_price(params: list<u8>) -> list<u8>;
+    mutate func deactivate(params: list<u8>) -> list<u8>;
+    mutate func submit_offer(params: list<u8>) -> list<u8>;
+    mutate func accept_offer(params: list<u8>) -> list<u8>;
+    mutate func reject_offer(params: list<u8>) -> list<u8>;
+    query func get_listing(params: list<u8>) -> list<u8>;
+    query func get_offer(params: list<u8>) -> list<u8>
+}

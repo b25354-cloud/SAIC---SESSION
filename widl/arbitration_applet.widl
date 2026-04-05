@@ -1,0 +1,7 @@
+interface arbitration_applet {
+    mutate initialise(params: bytes) -> bytes;
+    mutate open_dispute(params: bytes) -> bytes;
+    mutate submit_evidence(params: bytes) -> bytes;
+    mutate assign_arbitrator(params: bytes) -> bytes;
+    mutate resolve_dispute(params: bytes) -> bytes;
+}

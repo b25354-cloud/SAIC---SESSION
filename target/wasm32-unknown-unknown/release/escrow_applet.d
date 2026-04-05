@@ -1,0 +1,1 @@
+/mnt/c/Users/JENISH/acp_protocol/target/wasm32-unknown-unknown/release/escrow_applet.wasm: /mnt/c/Users/JENISH/acp_protocol/acp_shared/src/lib.rs /mnt/c/Users/JENISH/acp_protocol/escrow_applet/src/lib.rs
